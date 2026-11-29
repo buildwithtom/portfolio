@@ -112,6 +112,36 @@ export const PROJECTS: Project[] = [
     description: "A health dashboard integrating wearable APIs to visualize daily activity, heart-rate zones, and training progress, with offline support.",
     stack: ["Next.js PWA", "Chart.js", "Tailwind CSS", "IndexedDB"],
   },
+  {
+    title: "Peekapix",
+    description: "A Chrome extension for comparing the computed styles of two elements, measuring their dimensions, and previewing CSS edits directly on the page.",
+    stack: ["React", "TypeScript", "WXT"],
+    githubUrl: "https://github.com/buildwithtom/peekapix",
+  },
+  {
+    title: "Novotium",
+    description: "A 3D village life simulator where players claim a garden plot, furnish a cottage, and trade belongings with their neighbours.",
+    stack: ["Three.js", "React", "TypeScript"],
+    githubUrl: "https://github.com/buildwithtom/novotium",
+  },
+  {
+    title: "OmniGenesis",
+    description: "Scroll through twelve illustrated chapters of cosmic history, from the early universe to Earth's formation, with scientific references for each chapter.",
+    stack: ["TypeScript", "WebGL", "GLSL"],
+    githubUrl: "https://github.com/buildwithtom/omnigenesis",
+  },
+  {
+    title: "Stillwater",
+    description: "A browser-based prototype where a 3D character narrates prepared biblical reflections in response to questions.",
+    stack: ["React Three Fiber", "Three.js", "TypeScript"],
+    githubUrl: "https://github.com/buildwithtom/stillwater",
+  },
+  {
+    title: "The Art of Forever",
+    description: "A mobile-first wedding invitation that uses scroll-triggered animation to guide guests through a couple's story, photo album, and ceremony details.",
+    stack: ["React", "TypeScript", "GSAP"],
+    githubUrl: "https://github.com/buildwithtom/abin-weds",
+  },
 ];
 
 export const EXPERIENCE = [
